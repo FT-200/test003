@@ -1,30 +1,22 @@
-﻿namespace test003
+﻿using System;
+
+class Program
 {
-    public class Program
+    static void Main(string[] args)
     {
-        static int ComboAttack(int DMG1, int DMG2, int DMG3)
-        {
-            return DMG1 + DMG2 + DMG3;
-        }
+        Test(100);
+        Test(88);
+        Test(104);
+        Test(112);
+    }
 
-        static void Main()
-        {
-            int ATK1 = 2;
-            int ATK2 = 4;
-            int ATK3 = 3;
-
-            int Combo1 = ComboAttack(ATK1, ATK2, ATK3);z
-            Console.WriteLine($"Урона нанесено: {Combo1} ");
-
-            int ATK4 = -1;
-            int ATK5 = 10;
-            int ATK6 = 5;
-
-            int Combo2 = ComboAttack(ATK4, ATK5, ATK6);
-            Console.WriteLine($"{Combo2} очков урона нанесено!");
-        }
+    static double ToCelsius(double f)
+    {
+        return 5.0 / 9.0 * (f - 32);
+    }
+    static void Test(double f)
+    {
+        double c = Math.Round(ToCelsius(f), 2);
+        Console.WriteLine(f + " градусов по Фаренгейту — это " + c + " градусов по Цельсию");
     }
 }
-
-//Зачем так длинно называть, не проще просто написать "Комбо Атака"?
-
