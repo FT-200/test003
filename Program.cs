@@ -1,30 +1,28 @@
-﻿namespace test003
+﻿using System;
+
+class Program
 {
-    public class Program
+    static string GetTitle(string firstName, string lastName, string job)
     {
-        static int ComboAttack(int DMG1, int DMG2, int DMG3)
-        {
-            return DMG1 + DMG2 + DMG3;
-        }
+        string title = firstName + " " + lastName + " the " + job;
+        return title;
+    }
+    static void Test(string firstName, string lastName, string job)
+    {
+        string title = GetTitle(firstName, lastName, job);
 
-        static void Main()
-        {
-            int ATK1 = 2;
-            int ATK2 = 4;
-            int ATK3 = 3;
+        Console.WriteLine("Имя: " + firstName);
+        Console.WriteLine("Фамилия: " + lastName);
+        Console.WriteLine("Работа: " + job);
+        Console.WriteLine("Титул: " + title);
+        Console.WriteLine();
+    }
 
-            int Combo1 = ComboAttack(ATK1, ATK2, ATK3);z
-            Console.WriteLine($"Урона нанесено: {Combo1} ");
-
-            int ATK4 = -1;
-            int ATK5 = 10;
-            int ATK6 = 5;
-
-            int Combo2 = ComboAttack(ATK4, ATK5, ATK6);
-            Console.WriteLine($"{Combo2} очков урона нанесено!");
-        }
+    static void Main()
+    {
+        Test("Frodo", "Baggins", "warrior");
+        Test("Bilbo", "Baggins", "thief");
+        Test("Gandalf", "The Grey", "wizard");
+        Test("Aragorn", "Son of Arathorn", "ranger");
     }
 }
-
-//Зачем так длинно называть, не проще просто написать "Комбо Атака"?
-
