@@ -21,6 +21,6 @@ class Program
     static void Test(string input1, int input2)
     {
         var (result1, result2) = BecomeWarrior(input1, input2);
-        Console.WriteLine(result1 + " имеет уровень силы: " + result2);
+        Console.WriteLine(result1 + " имеет уровень мощи: " + result2);
     }
 }
